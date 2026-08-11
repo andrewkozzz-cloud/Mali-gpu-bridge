@@ -25,7 +25,7 @@ Android vendor GLES (Mali) <- virgl_test_server_android --angle-gl
 
 ## Quick start
     pkg install git
-    git clone https://github.com/<YOUR-NAME>/mali-gpu-bridge.git
+    git clone https://github.com/andrewkozzz-cloud/Mali-gpu-bridge.git
     bash mali-gpu-bridge/scripts/install-virgl.sh
     bash mali-gpu-bridge/scripts/start-virgl.sh
     proot-distro login ubuntu --shared-tmp
